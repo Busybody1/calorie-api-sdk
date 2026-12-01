@@ -1,0 +1,49 @@
+{
+  "name": "calorie-api",
+  "version": "0.1.0",
+  "description": "Calorie API client for Node.js. Nutrition API for food search, barcode lookup, nutrient data, macro targets, portions and recipe nutrition across 6.8M+ foods.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/client.test.js test/local-server.test.js"
+  },
+  "keywords": [
+    "nutrition api",
+    "calorie api",
+    "food database",
+    "barcode",
+    "macros",
+    "nutrition",
+    "calories",
+    "food api",
+    "food search",
+    "upc",
+    "recipe nutrition",
+    "tdee",
+    "calorieapi"
+  ],
+  "homepage": "https://calorieapi.com/nutrition-api",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Busybody1/calorie-api-sdk.git",
+    "directory": "js"
+  },
+  "author": "BusyBody FIT LTD",
+  "license": "MIT"
+}

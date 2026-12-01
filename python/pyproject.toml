@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calorie-api"
+dynamic = ["version"]
+description = "Calorie API client for Python. Nutrition API for food search, barcode lookup, nutrient data, macro targets, portions and recipe nutrition across 6.8M+ foods."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "BusyBody FIT LTD" }]
+keywords = [
+    "nutrition api",
+    "calorie api",
+    "food database",
+    "barcode",
+    "macros",
+    "nutrition",
+    "calories",
+    "food api",
+    "food search",
+    "upc",
+    "recipe nutrition",
+    "tdee",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://calorieapi.com/nutrition-api"
+Documentation = "https://calorieapi.com/docs"
+Pricing = "https://calorieapi.com/pricing"
+Repository = "https://github.com/Busybody1/calorie-api-sdk"
+
+[tool.setuptools.dynamic]
+version = { attr = "calorie_api._version.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+calorie_api = ["py.typed"]
